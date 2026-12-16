@@ -1,0 +1,16 @@
+name: FlySpeed
+main: net.dr4g0n20.flyspeed.FlySpeedPlugin
+version: 1.0.0
+author: Dr4g0n20
+description: Set player flying speeds on Spigot 1.12.2.
+commands:
+  fspeed:
+    description: View or change flying speed.
+    usage: /fspeed [speed] [player]
+permissions:
+  flyspeed.use:
+    description: Allows changing your own flying speed.
+    default: true
+  flyspeed.others:
+    description: Allows changing another player's flying speed.
+    default: op
